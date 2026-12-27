@@ -1,0 +1,10 @@
+{
+  "loader": "neoforge:obj",
+  "model": "create_blueprint_printer:models/item/basic_optic.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "textures": {
+    "particle": "create_blueprint_printer:item/basic_printer"
+  }
+}

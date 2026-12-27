@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.vitalink.printer.server.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ProjectionMouse"],
+  "mixins": [
+    "OwnershipMixin",
+    "FluidTickMixin",
+    "ScrollBounds"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+
+

@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "create_blueprint_printer:printing_upgrade", "required": false }
+  ]
+}

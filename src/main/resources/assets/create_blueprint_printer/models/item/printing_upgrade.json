@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "create_blueprint_printer:item/printing_upgrade"
+  }
+}

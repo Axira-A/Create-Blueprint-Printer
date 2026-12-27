@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CBC",
+    "ALA",
+    "  G"
+  ],
+  "key": {
+    "C": {
+      "item": "create:copper_sheet"
+    },
+    "B": {
+      "item": "create:brass_ingot"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "L": {
+      "item": "create:polished_rose_quartz"
+    },
+    "G": {
+      "item": "create:cogwheel"
+    }
+  },
+  "result": {
+    "id": "create_blueprint_printer:basic_blueprint_printer",
+    "count": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PSP",
+    "ATA",
+    "PSP"
+  ],
+  "key": {
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "S": {
+      "item": "create:sturdy_sheet"
+    },
+    "A": {
+      "item": "create:mechanical_arm"
+    },
+    "T": {
+      "item": "create_blueprint_printer:precision_blueprint_printer"
+    }
+  },
+  "result": {
+    "id": "create_blueprint_printer:advanced_blueprint_printer",
+    "count": 1
+  }
+}

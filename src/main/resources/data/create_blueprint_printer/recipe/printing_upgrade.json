@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    { "type": "neoforge:mod_loaded", "modid": "sophisticatedbackpacks" },
+    { "type": "neoforge:mod_loaded", "modid": "sophisticatedcore" }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [" S ", "BUB", " T "],
+  "key": {
+    "S": { "item": "create:empty_schematic" },
+    "B": { "item": "create:brass_ingot" },
+    "U": { "item": "sophisticatedbackpacks:upgrade_base" },
+    "T": { "item": "create:electron_tube" }
+  },
+  "result": { "id": "create_blueprint_printer:printing_upgrade", "count": 1 }
+}

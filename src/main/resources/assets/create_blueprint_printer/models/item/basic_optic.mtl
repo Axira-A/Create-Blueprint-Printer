@@ -1,0 +1,3 @@
+newmtl printer
+Kd 1.0 1.0 1.0
+map_Kd create_blueprint_printer:item/basic_printer
